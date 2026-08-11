@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #0C0417;
+}
+
+.spotify-logo{
+    margin: 55px 0 111px 35px;
+}
+
+.spotify-logo img {
+    width: 140px;
+    height: 45px;
+}
+
+.life h1 {
+  color: #1ED760;
+  text-align: center;
+  font-size: 64px;
+}
+
+.sing-in {
+    text-align: center;
+    color: #1ED760;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 32px 0 31px 0;
+}
+
+.social-buttons-border {
+    border: 3px solid #1ED760;
+    border-radius: 65px;
+    width: 446px;
+    height: 175px;
+    margin: 0 auto;
+}
+
+.social-buttons{
+    display: flex;
+    padding: 36px 56px 40px 57px;
+    gap: 75px;
+
+}
+
+.apple-button {
+    position: relative;
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.apple {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.apple-hover {
+    display: none;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: -20px;
+}
+
+.apple-button:hover .apple-normal {
+    display: none;
+}
+
+.apple-button:hover .apple-hover {
+    display: block;
+}
+
+.social-buttons img {
+    width: 97px;
+    height: 98px;
+}
